@@ -1,0 +1,28 @@
+using LINQ.Questions;
+
+Console.WriteLine("\n===== Q01 =====");
+Q01SeafoodProducts.Run();
+Console.WriteLine("\n===== Q02 =====");
+Q02ProductNames.Run();
+Console.WriteLine("\n===== Q03 =====");
+Q03SortByPrice.Run();
+Console.WriteLine("\n===== Q04 =====");
+Q04PriceBetween.Run();
+Console.WriteLine("\n===== Q05 =====");
+Q05CondimentsInStock.Run();
+Console.WriteLine("\n===== Q06 =====");
+Q06StockStatus.Run();
+Console.WriteLine("\n===== Q07 =====");
+Q07NameWithPosition.Run();
+Console.WriteLine("\n===== Q08 =====");
+Q08SortByCategoryThenPrice.Run();
+Console.WriteLine("\n===== Q09 =====");
+Q09BeveragesByStock.Run();
+Console.WriteLine("\n===== Q10 =====");
+Q10OrdersFrom1997.Run();
+Console.WriteLine("\n===== Q11 =====");
+Q11PositionAlongsideName.Run();
+Console.WriteLine("\n===== Q12 =====");
+Q12SortWords.Run();
+Console.WriteLine("\n===== Q13 =====");
+Q13DigitsWithSecondLetterI.Run();
